@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: #1e293b;
+  border-bottom: 2px solid #334155;
+}
+
+.navbar .brand {
+  font-weight: 700;
+  font-size: 20px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.navbar .links a,
+.navbar .links button {
+  margin-left: 16px;
+  color: #cbd5e1;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.navbar .links a:hover {
+  color: #38bdf8;
+}
+
+.container {
+  max-width: 900px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #f1f5f9;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.form input,
+.form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.form button,
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.trainer-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.trainer-card h3 {
+  margin: 0 0 8px;
+  color: #f1f5f9;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge.available {
+  background: #16a34a;
+  color: #fff;
+}
+
+.badge.booked {
+  background: #b91c1c;
+  color: #fff;
+}
+
+.search {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #e2e8f0;
+  margin: 12px 0;
+}
+
+.info {
+  color: #38bdf8;
+}
+
+.error {
+  color: #f87171;
+}
+
+.bookings li {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  list-style: none;
+}
